@@ -30,16 +30,25 @@ cat ~/.ssh/id_ed25519.pub
 SSH -T git@github.com
 ```
 
-6、远程仓库建立（在项目地址打开git bash)
+6、远程仓库建立,提交（在项目地址打开git bash)
 
 ```
 git inti
 git remote add origin git@github.com:Kingkmh/testxiaoniu.git  #添加远程仓库
 git branch -M main  #重命名分支为main
 
-git add 
+git add . #文件添加到暂存区
 git commit -m "初始提交"
-git push -u o
+git push -u origin main
+```
+
+7、后续提交（先更新再提交）
+
+```
+git pull origin main
+git add .
+git commit -m "代码变更"
+git push origin main
 ```
 
 
